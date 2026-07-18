@@ -1,0 +1,25 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local Databases & Dynamic Uploads
+chroma_db/
+uploads/
+
+# User PDF/Data files (Optional to ignore or include, usually ignored)
+test_doc.pdf
+*.pdf
+
+# Streamlit config/credentials
+.streamlit/
+
+# OS Files
+.DS_Store
+Thumbs.db
